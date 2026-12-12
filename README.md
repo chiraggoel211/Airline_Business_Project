@@ -39,6 +39,9 @@ The dashboard brings important business metrics together in one place, making it
 
 ### Dashboard Preview
 
+### Dashboard Preview
+
+![Airline Business Performance Dashboard](Airline_Dashboard_Overview.png)
 
 *An interactive overview of airline performance, revenue distribution, passenger bookings, and flight operations.*
 
