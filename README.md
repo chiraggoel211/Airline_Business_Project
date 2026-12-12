@@ -39,13 +39,10 @@ The dashboard brings important business metrics together in one place, making it
 
 ### Dashboard Preview
 
-### Dashboard Preview
+https://github.com/chiraggoel211/Airline_Business_Project/blob/main/Airline_Project_Dashboard.webp
 
-![Airline Business Performance Dashboard](Airline_Dashboard_Overview.png)
+Here is a visual overview of the Power BI dashboard, highlighting airline performance, revenue distribution, passenger bookings, and flight operations.
 
-*An interactive overview of airline performance, revenue distribution, passenger bookings, and flight operations.*
-
-**Power BI File:** `Airline_Dashboard.pbix`
 
 ## SQL Concepts Applied
 
